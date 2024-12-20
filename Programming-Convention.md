@@ -8,3 +8,7 @@
 - R5 is another callee-saved register, as %rbp;
 - R6 is the stack pointer, as %rsp;
 - R7 is for temperarorily store PC.
+
+## User Space Usage
+
+Memory from xF000 to xFDFF is reserved for User Stack. The top of the User Stack shall not exceed xF000. Library functions are loaded from xD000 to xEFFF. All code should be position-independent.
