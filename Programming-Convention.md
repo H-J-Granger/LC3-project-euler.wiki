@@ -15,4 +15,4 @@ Memory from xF000 to xFDFF is reserved for User Stack. The top of the User Stack
 
 ## Function vs. Subroutine
 
-In this project, we are distinguishing functions and subroutines. 
+In this project, we are distinguishing functions and subroutines. Functions have their name in lowercase, while subroutines have their name in uppercase.
